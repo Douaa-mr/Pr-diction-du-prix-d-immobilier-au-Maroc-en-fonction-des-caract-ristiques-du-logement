@@ -1,0 +1,2 @@
+# Pr-diction-du-prix-d-immobilier-au-Maroc-en-fonction-des-caract-ristiques-du-logement
+Développement d’un modèle de machine learning pour la prédiction des prix de l’immobilier au Maroc à partir des caractéristiques des logements (surface, localisation, nombre de pièces, etc.). Les résultats montrent une estimation fiable des prix et mettent en évidence l’influence des principales variables sur la valeur des biens immobiliers.
